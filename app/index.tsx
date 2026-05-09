@@ -9,7 +9,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Axelroy M. Socobos</Text>
+      <Text>AV Christian Adan</Text>
 
     </View>
   );
